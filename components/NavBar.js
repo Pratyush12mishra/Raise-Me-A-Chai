@@ -88,7 +88,7 @@ const NavBar = () => {
         
         <nav className={`flex  py-4 fixed text-white bg-black justify-between px-10 w-full top-0 z-10`}>
           <div className='flex justify-center items-center'>
-            <span className='font-black font-sans text-2xl cursor-pointer' onClick={homeRoute}>Get Me A Chai</span>
+            <span className='font-black font-sans text-2xl cursor-pointer' onClick={homeRoute}>RAISE ME A CHAI</span>
           </div>
           <div>
 

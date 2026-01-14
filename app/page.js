@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 import Login from "@/components/login";
 import Signup from "@/components/signin";
-import { useModal } from '../app/ModalContext';
+import { useModal } from './ModalContext';
 import { useSession } from "next-auth/react";
 import Link from "next/link";
 import { fetchDisplayname } from "./actions/useractions";
